@@ -186,7 +186,27 @@ html.locked,html.locked body{overflow:hidden}
 .steps .n{font-family:var(--display);font-size:40px;line-height:1;color:var(--tape);font-variant-numeric:lining-nums}
 .steps h3{margin-bottom:6px}
 .steps p{font-size:16px;line-height:1.55;color:var(--on-suit-muted);max-width:32em}
-.pp-cta{margin-top:32px}
+.ticket{position:relative;justify-self:end;align-self:start;width:100%;max-width:440px;margin-top:40px;background:var(--paper);color:var(--ink);padding:34px 22px 22px;border-radius:2px;box-shadow:0 2px 0 rgba(0,0,0,.2)}
+.ticket::before{content:"";position:absolute;left:50%;bottom:calc(100% - 19px);height:56px;border-left:1.5px solid var(--tape);opacity:.85}
+.ticket .hole{position:absolute;top:12px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--suit);box-shadow:inset 0 0 0 2px var(--tape)}
+.t-head{font-family:var(--display);font-size:22px;line-height:1.2;text-align:center;padding-bottom:16px;margin-bottom:18px;border-bottom:2px dashed var(--thread)}
+.ticket fieldset{border:0;margin:0 0 18px}
+.ticket legend{font-size:15px;font-weight:600;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{min-height:40px;padding:0 13px;border:1px solid var(--rule);border-radius:2px;background:var(--chalk);font-size:15px;transition:background .15s,color .15s,border-color .15s}
+.chips button:hover{border-color:var(--ink)}
+.chips button[aria-pressed="true"]{background:var(--suit);border-color:var(--suit);color:var(--chalk)}
+.ticket :focus-visible{outline-color:var(--thread)}
+.t-sum{display:grid;gap:2px;padding:14px 0;margin:4px 0 16px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.t-k{font-size:13px;color:var(--muted)}
+.t-sum b{font-family:var(--display);font-weight:400;font-size:22px;line-height:1.2;min-height:1.2em}
+.t-sum.empty b{color:var(--muted);font-size:18px}
+.t-wa{width:100%}
+.t-wa[aria-disabled="true"]{opacity:.45;pointer-events:none}
+.t-tg{display:block;width:100%;min-height:48px;margin-top:6px;font-weight:600;font-size:15px;color:var(--suit);text-decoration:underline;text-decoration-color:var(--tape);text-decoration-thickness:2px;text-underline-offset:4px}
+.t-tg[aria-disabled="true"]{opacity:.45;pointer-events:none}
+.t-note{margin-top:6px;font-size:13px;line-height:1.45;color:var(--muted);text-align:center}
+@media (max-width:860px){.ticket{justify-self:stretch;max-width:none;margin-top:72px;padding:34px 16px 18px}.ticket::before{height:52px}}
 .tag{position:relative;justify-self:center;background:var(--paper);color:var(--ink);padding:16px 16px 20px;border-radius:2px;transform:rotate(1.6deg);max-width:320px;width:100%;margin-top:48px;box-shadow:0 2px 0 rgba(0,0,0,.2)}
 .tag::before{content:"";position:absolute;left:50%;bottom:calc(100% - 17px);height:64px;border-left:1.5px solid var(--tape);transform:rotate(-4deg);transform-origin:bottom;opacity:.85}
 .tag .hole{position:absolute;top:10px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--suit);box-shadow:inset 0 0 0 2px var(--tape)}
@@ -378,13 +398,27 @@ dialog.sheet[open]{animation:pop .35s var(--ease)}
           <li><span class="n">2</span><div><h3>Отправьте туда, где вам удобно</h3><p>WhatsApp или Telegram. Мастер ответит ценой и сроком.</p></div></li>
           <li><span class="n">3</span><div><h3>Принесите на Нижегородскую, 29-33с7</h3><p>Пн–пт с 11 до 19, в субботу с 11 до 18. Сделаем к оговорённому сроку.</p></div></li>
         </ol>
-        <div class="pp-cta"><button class="btn btn-main js-ask" type="button">Отправить фото мастеру</button></div>
       </div>
-      <figure class="tag">
+      <form class="ticket" id="ticket" onsubmit="return false">
         <span class="hole" aria-hidden="true"></span>
-        <img src="img/thumb.webp" alt="Тёмно-синий пиджак на плечиках" width="400" height="600" loading="lazy">
-        <figcaption><span class="tag-k">Заявка по фото</span><b>Пиджак: укоротить рукава на 2 см</b><span>Фото получено. Цену и срок мастер пришлёт ответом в мессенджер.</span></figcaption>
-      </figure>
+        <p class="t-head">Заявка по фото</p>
+        <fieldset>
+          <legend>Что за вещь?</legend>
+          <div class="chips" data-g="item">
+            <button type="button">Брюки</button><button type="button">Джинсы</button><button type="button">Платье</button><button type="button">Юбка</button><button type="button">Пиджак</button><button type="button">Рубашка</button><button type="button">Пальто</button><button type="button">Куртка</button><button type="button">Другое</button>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Что сделать?</legend>
+          <div class="chips" data-g="job">
+            <button type="button">Укоротить</button><button type="button">Ушить</button><button type="button">Расширить</button><button type="button">Заменить молнию</button><button type="button">Починить</button><button type="button">Сшить</button>
+          </div>
+        </fieldset>
+        <div class="t-sum" aria-live="polite"><span class="t-k">Ваша заявка</span><b id="tSum">Выберите вещь и работу</b></div>
+        <a class="btn btn-main t-wa" id="tWa" target="_blank" rel="noopener" href="#">Отправить в WhatsApp</a>
+        <button class="t-tg" type="button" id="tTg">Отправить в Telegram</button>
+        <p class="t-note" id="tNote">В чате приложите фото вещи, мастер ответит ценой и сроком.</p>
+      </form>
     </div>
   </div>
 </section>
@@ -526,6 +560,37 @@ dialog.sheet[open]{animation:pop .35s var(--ease)}
   });
   document.getElementById('sheetClose').addEventListener('click',function(){sheet.close()});
   sheet.addEventListener('click',function(e){if(e.target===sheet)sheet.close()});
+
+  // order ticket: pick item + job -> prefilled message
+  (function(){
+    var t=document.getElementById('ticket');if(!t)return;
+    var pick={item:'',job:''},sum=document.getElementById('tSum'),wa=document.getElementById('tWa'),tg=document.getElementById('tTg'),note=document.getElementById('tNote');
+    var noteBase=note.textContent;
+    function text(){return 'Здравствуйте! '+pick.item+': '+pick.job.toLowerCase()+'. Хочу узнать цену, отправляю фото:'}
+    function upd(){
+      var ok=pick.item&&pick.job;
+      sum.parentNode.classList.toggle('empty',!ok&&!pick.item&&!pick.job);
+      sum.textContent=ok?(pick.item+': '+pick.job.toLowerCase()):(pick.item?pick.item+': что сделать?':(pick.job?'Какая вещь? '+pick.job.toLowerCase():'Выберите вещь и работу'));
+      wa.setAttribute('aria-disabled',ok?'false':'true');tg.setAttribute('aria-disabled',ok?'false':'true');
+      wa.href=ok?'https://wa.me/'+PHONE+'?text='+encodeURIComponent(text()):'#';
+      note.textContent=noteBase;
+    }
+    t.querySelectorAll('.chips').forEach(function(g){
+      g.querySelectorAll('button').forEach(function(b){
+        b.setAttribute('aria-pressed','false');
+        b.addEventListener('click',function(){
+          g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+          pick[g.dataset.g]=b.textContent;upd();
+        });
+      });
+    });
+    tg.addEventListener('click',function(){
+      var w=window.open(TG,'_blank');if(w){try{w.opener=null}catch(e){}}
+      if(navigator.clipboard){navigator.clipboard.writeText(text()).then(function(){note.textContent='Текст заявки скопирован: вставьте его в чат Telegram и приложите фото.'},function(){})}
+      if(!w)location.href=TG;
+    });
+    upd();
+  })();
 
   // tape measure (hero + intro)
   function buildTape(svg,cm){
