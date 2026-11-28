@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ателье «Айза» на Нижегородской — ремонт и подгонка одежды у метро «Нижегородская», Москва</title>
-<meta name="description" content="Ателье «Айза» на Нижегородской улице, 29-33с7, рядом с метро «Нижегородская». Подгонка по фигуре, укорачивание брюк и рукавов, замена молнии, ремонт верхней одежды и пошив. Пришлите фото в WhatsApp или Telegram — мастер назовёт цену. Пн–пт 11:00–19:00, сб 11:00–18:00.">
+<meta name="description" content="Ателье «Айза» на Нижегородской улице, 29-33с7, у метро «Нижегородская». Подгонка по фигуре, укорачивание брюк и рукавов, замена молнии, ремонт верхней одежды и пошив. Пришлите фото в WhatsApp или Telegram — мастер назовёт цену. Пн–пт 11:00–19:00, сб 11:00–18:00.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#1f2b38">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Ателье «Айза» на Нижегородской">
-<meta property="og:description" content="Ремонт, подгонка и пошив одежды у метро «Нижегородская». Пришлите фото вещи — мастер назовёт цену.">
+<meta property="og:description" content="Ремонт, подгонка и пошив одежды у метро «Нижегородская». Пришлите фото вещи — мастер назовёт цену и срок.">
 <meta property="og:image" content="img/hero.webp">
 <meta property="og:locale" content="ru_RU">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f2b38'/%3E%3Cpath d='M14 40h36' stroke='%23f1e6b8' stroke-width='8'/%3E%3Cpath d='M18 36v-6M24 36v-3M30 36v-6M36 36v-3M42 36v-6' stroke='%231f2b38' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231f2b38'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='30' fill='%23f1e6b8' text-anchor='middle'%3EА%3C/text%3E%3Cpath d='M16 50h6M26 50h6M36 50h6M46 50h4' stroke='%23d0453b' stroke-width='2.4'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
@@ -25,7 +25,7 @@
   "additionalType": "https://schema.org/TailorShop",
   "name": "Ателье «Айза»",
   "alternateName": "Ателье на Нижегородской, 29",
-  "description": "Ателье по пошиву и ремонту одежды: подгонка по фигуре, укорачивание брюк и рукавов, замена молнии, ремонт верхней одежды, пошив. Рядом с метро «Нижегородская».",
+  "description": "Ателье по пошиву и ремонту одежды: подгонка по фигуре, укорачивание брюк и рукавов, замена молнии, ремонт верхней одежды, пошив. У метро «Нижегородская».",
   "image": "img/hero.webp",
   "telephone": "+7-967-035-55-22",
   "address": {
@@ -35,11 +35,14 @@
     "addressRegion": "Москва",
     "addressCountry": "RU"
   },
+  "geo": {"@type":"GeoCoordinates","latitude":55.733088,"longitude":37.714037},
+  "hasMap": "https://yandex.ru/maps/org/atelier/192716697208/",
   "areaServed": "Москва, Нижегородский район",
   "openingHoursSpecification": [
     {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"11:00","closes":"19:00"},
     {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"11:00","closes":"18:00"}
   ],
+  "sameAs": ["https://yandex.ru/maps/org/atelier/192716697208/"],
   "makesOffer": [
     {"@type":"Offer","itemOffered":{"@type":"Service","name":"Подгонка одежды по фигуре"}},
     {"@type":"Offer","itemOffered":{"@type":"Service","name":"Укорачивание брюк и джинсов"}},
@@ -53,25 +56,18 @@
 </script>
 
 <style>
-/* Tokens: сукно / бумага / графит / нить / лента */
+/* ===== tokens: сукно / бумага / графит / нить / лента ===== */
 :root{
-  --suit:#1f2b38;      /* сукно — тёмно-синяя костюмная шерсть */
-  --suit-2:#283747;
-  --paper:#f3f4f0;     /* лекальная бумага */
-  --paper-2:#e7e9e3;
-  --ink:#1c2026;       /* графит */
-  --muted:#5b636d;
-  --rule:#d4d8d1;
-  --thread:#b3261e;    /* наметочная нить */
-  --tape:#f1e6b8;      /* сантиметровая лента */
-  --chalk:#ffffff;
-  --on-suit:#e9edf1;
-  --on-suit-muted:#a7b2bd;
-  --rule-suit:rgba(233,237,241,.16);
-  --display:"Tenor Sans", "Helvetica Neue", Arial, sans-serif;
-  --text:"Onest", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --gut:clamp(16px,4vw,56px);
-  --max:1280px;
+  --suit:#1f2b38; --suit-2:#283747;
+  --paper:#f3f4f0; --paper-2:#e7e9e3;
+  --ink:#1c2026; --muted:#5b636d; --rule:#d4d8d1;
+  --thread:#b3261e; --tape:#f1e6b8; --chalk:#ffffff;
+  --on-suit:#e9edf1; --on-suit-muted:#a7b2bd; --rule-suit:rgba(233,237,241,.16);
+  --display:"Tenor Sans","Helvetica Neue",Arial,sans-serif;
+  --text:"Onest",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --gut:clamp(16px,4vw,56px); --max:1240px;
+  --cols:minmax(0,7fr) minmax(0,5fr); --colgap:clamp(32px,5vw,72px);
+  --sec:clamp(64px,8vw,112px);
   --ease:cubic-bezier(.22,.8,.16,1);
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -80,201 +76,188 @@ body{background:var(--paper);color:var(--ink);font-family:var(--text);font-size:
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-:focus-visible{outline:2px solid var(--thread);outline-offset:3px;border-radius:4px}
+:focus-visible{outline:2px solid var(--thread);outline-offset:3px;border-radius:2px}
+.on-suit :focus-visible{outline-color:var(--tape)}
 ::selection{background:var(--tape);color:var(--ink)}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
-h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:-.01em;line-height:1.05}
-h2{font-size:clamp(34px,4.6vw,64px)}
-.lede{font-size:clamp(17px,1.4vw,19px);color:var(--muted);max-width:34em}
+
+/* type scale: 13 / 15-16 / 17-19 / 21-26 / h2 46 / h1 64 */
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,46px);line-height:1.08}
+h3{font-size:clamp(21px,1.9vw,26px);line-height:1.2}
+p,dd,figcaption{text-wrap:pretty}
+.lede{font-size:clamp(17px,1.4vw,19px);line-height:1.55;color:var(--muted);max-width:30em}
 
 /* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:0 28px;border-radius:3px;font-weight:600;font-size:16px;text-decoration:none;transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:0 28px;border-radius:3px;font-weight:600;font-size:16px;text-decoration:none;transition:background .25s,color .25s,border-color .25s,transform .2s var(--ease)}
 .btn:active{transform:scale(.98)}
 .btn-main{background:var(--suit);color:var(--chalk)}
 .btn-main:hover{background:var(--ink)}
-.btn-line{border:1.5px solid var(--ink);color:var(--ink)}
+.btn-line{border:1px solid var(--ink);color:var(--ink)}
 .btn-line:hover{background:var(--ink);color:var(--paper)}
 .on-suit .btn-main{background:var(--tape);color:var(--ink)}
 .on-suit .btn-main:hover{background:var(--chalk)}
-.on-suit .btn-line{border-color:var(--on-suit-muted);color:var(--on-suit)}
-.on-suit .btn-line:hover{background:var(--on-suit);color:var(--suit)}
 .btn .cam{width:20px;height:20px;flex:none}
 
+/* wordmark */
+.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;line-height:1;white-space:nowrap}
+.brand-word{font-family:var(--display);font-size:30px;line-height:1;color:var(--ink);padding-bottom:6px;background:linear-gradient(90deg,var(--thread) 4px,transparent 4px) 0 100%/7px 1.5px repeat-x}
+.brand-sub{font-size:12px;line-height:1.25;color:var(--muted);padding-left:12px;border-left:1px solid var(--rule)}
+
 /* header */
-.hdr{position:sticky;top:0;z-index:40;background:rgba(243,244,240,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+.hdr{position:sticky;top:0;z-index:40;background:rgba(243,244,240,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
 .hdr.scrolled{border-color:var(--rule)}
-.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
-.brand{font-family:var(--display);font-size:19px;text-decoration:none;white-space:nowrap}
-.brand span{color:var(--muted)}
-.hdr-right{display:flex;align-items:center;gap:20px}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.hdr-right{display:flex;align-items:center;gap:24px}
 .hdr-tel{font-weight:600;text-decoration:none;white-space:nowrap}
 .hdr .btn{min-height:44px;padding:0 20px;font-size:14px}
-@media (max-width:720px){.hdr-tel{display:none}.brand{font-size:17px}}
-@media (max-width:420px){.brand{font-size:15px;white-space:normal;line-height:1.15;max-width:150px}.hdr .btn{padding:0 16px}}
+@media (max-width:720px){.hdr .wrap{height:62px}.hdr-tel{display:none}}
+@media (max-width:420px){.brand-word{font-size:26px}.brand-sub{font-size:11px}.hdr .btn{padding:0 14px}}
 
 /* hero */
-.hero{position:relative;padding:clamp(36px,6vw,80px) 0 0;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,5vw,72px);align-items:end}
-.hero h1{font-size:clamp(39px,5.6vw,80px);line-height:.98;letter-spacing:-.025em}
-.hero .lede{margin:28px 0 34px;color:var(--ink)}
+.hero{padding-top:clamp(32px,5vw,72px);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:var(--cols);grid-template-areas:"h p" "t p";column-gap:var(--colgap);row-gap:32px;align-items:start}
+.hero h1{grid-area:h;font-size:clamp(36px,4.6vw,64px);line-height:1.02;letter-spacing:-.025em}
+.hero h1 span{display:block}
+.hero-text{grid-area:t}
+.hero .lede{color:var(--ink);margin-bottom:32px}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
-.rating{display:inline-flex;align-items:center;gap:10px;margin-top:30px;font-size:15px;color:var(--muted);text-decoration:none}
+.rating{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:20px;font-size:15px;color:var(--muted);text-decoration:none}
 .rating b{color:var(--ink);font-weight:600}
 .rating svg{color:var(--thread)}
-.hero-photo{position:relative;aspect-ratio:3/4;max-height:640px;width:100%;overflow:hidden;border-radius:2px;background:var(--paper-2)}
-.hero-photo img{width:100%;height:100%;object-fit:cover}
+.rating:hover span{text-decoration:underline;text-underline-offset:3px}
+.hero-photo{grid-area:p;position:relative;align-self:stretch;min-height:420px;overflow:hidden;border-radius:2px;background:var(--paper-2)}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%}
 
 /* tape measure — the one bold element */
-.tape-zone{position:relative;height:clamp(120px,14vw,190px);margin-top:-40px;pointer-events:none;z-index:2}
-.tape{position:absolute;left:-4vw;right:-4vw;top:50%;height:clamp(54px,5.4vw,72px);transform:translateY(-50%) rotate(-3.2deg);background:var(--tape);box-shadow:0 2px 0 rgba(28,32,38,.14);overflow:hidden}
+.tape-zone{position:relative;height:clamp(120px,13vw,180px);margin-top:-36px;pointer-events:none;z-index:2}
+.tape{position:absolute;left:-4vw;right:-4vw;top:50%;height:clamp(54px,5.2vw,70px);transform:translateY(-50%) rotate(-3.2deg);background:var(--tape);box-shadow:0 2px 0 rgba(28,32,38,.14);overflow:hidden}
 .tape svg{position:absolute;left:0;top:0;height:100%;width:auto;transform:translateX(-18%);transition:transform 1.8s var(--ease)}
 .ready .tape svg{transform:translateX(0)}
 .tape-tip{position:absolute;left:0;top:-4px;bottom:-4px;width:calc(4vw + 26px);background:linear-gradient(90deg,#8d949b,#c9ced3 45%,#8d949b);border-radius:0 3px 3px 0}
-@media (prefers-reduced-motion:reduce){.tape svg{transition:none;transform:none}}
 
 @media (max-width:860px){
-  .hero-grid{grid-template-columns:1fr}
-  .hero-photo{aspect-ratio:4/3.4;max-height:none;margin-top:8px}
-  .hero{display:flex;flex-direction:column;padding-top:8px}
-  .tape-zone{order:-1;margin:0 0 8px;height:92px}
-  .hero-photo{aspect-ratio:3/2;margin-bottom:8px}
+  .hero{display:flex;flex-direction:column;padding-top:4px}
+  .tape-zone{order:-1;height:92px;margin:0 0 4px}
+  .hero-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"h" "t" "p";row-gap:24px}
+  .hero-photo{min-height:0;aspect-ratio:4/3;margin-bottom:32px}
+  .hero-photo img{position:static}
 }
+@media (max-width:480px){.hero-cta .btn{flex:1 1 100%}}
 
-/* sections */
-.sec{padding:clamp(72px,10vw,140px) 0}
-.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px;align-items:end;margin-bottom:clamp(40px,5vw,72px)}
-.sec-head .lede{justify-self:end}
-@media (max-width:820px){.sec-head{grid-template-columns:1fr}.sec-head .lede{justify-self:start}}
+/* section rhythm */
+.sec{padding:var(--sec) 0}
+.sec:not(.suit)+.sec:not(.suit){padding-top:0}
+.sec:not(.suit)+.sec:not(.suit)>.wrap{border-top:1px solid var(--rule);padding-top:var(--sec)}
+.sec-head{display:grid;grid-template-columns:var(--cols);column-gap:var(--colgap);row-gap:16px;align-items:end;margin-bottom:clamp(36px,4.5vw,64px)}
+.split{display:grid;grid-template-columns:var(--cols);column-gap:var(--colgap);row-gap:48px;align-items:start}
+@media (max-width:860px){.sec-head,.split{grid-template-columns:minmax(0,1fr)}}
 
-/* price by photo */
+/* dark sections */
 .suit{background:var(--suit);color:var(--on-suit)}
 .suit .lede{color:var(--on-suit-muted)}
-.pp-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,380px);gap:clamp(40px,7vw,110px);align-items:center}
-.steps{list-style:none;counter-reset:s}
-.steps li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;padding:26px 0;border-top:1px solid var(--rule-suit)}
-.steps li:last-child{border-bottom:1px solid var(--rule-suit)}
-.steps .n{font-family:var(--display);font-size:44px;line-height:1;color:var(--tape)}
-.steps h3{font-size:clamp(24px,2.2vw,30px);margin-bottom:6px}
-.steps p{color:var(--on-suit-muted);max-width:32em}
-.msg-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
-.msg-btn{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 22px 0 10px;border-radius:3px;background:rgba(233,237,241,.08);border:1px solid var(--rule-suit);color:var(--on-suit);font-weight:600;text-decoration:none;transition:background .25s,border-color .25s}
-.msg-btn:hover{background:rgba(233,237,241,.16);border-color:var(--on-suit-muted)}
-.msg-ic{width:38px;height:38px;border-radius:3px;display:grid;place-items:center;flex:none}
-.ic-wa,.ic-tg,.ic-max,.ic-tel{background:transparent;border:1px solid currentColor}
-.ic-max span{font:700 10px/1 var(--text);color:currentColor;letter-spacing:.02em}
 
-.tag{position:relative;background:var(--paper);color:var(--ink);padding:16px 16px 20px;border-radius:2px;transform:rotate(1.6deg);max-width:320px;width:100%;margin:0 auto;box-shadow:0 2px 0 rgba(0,0,0,.2)}
+/* price by photo */
+.steps{list-style:none}
+.steps li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding:24px 0;border-top:1px solid var(--rule-suit)}
+.steps li:last-child{border-bottom:1px solid var(--rule-suit)}
+.steps .n{font-family:var(--display);font-size:40px;line-height:1;color:var(--tape);font-variant-numeric:lining-nums}
+.steps h3{margin-bottom:6px}
+.steps p{font-size:16px;line-height:1.55;color:var(--on-suit-muted);max-width:32em}
+.pp-cta{margin-top:32px}
+.tag{position:relative;justify-self:center;background:var(--paper);color:var(--ink);padding:16px 16px 20px;border-radius:2px;transform:rotate(1.6deg);max-width:320px;width:100%;margin-top:48px;box-shadow:0 2px 0 rgba(0,0,0,.2)}
+.tag::before{content:"";position:absolute;left:50%;bottom:calc(100% - 17px);height:64px;border-left:1.5px solid var(--tape);transform:rotate(-4deg);transform-origin:bottom;opacity:.85}
 .tag .hole{position:absolute;top:10px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--suit);box-shadow:inset 0 0 0 2px var(--tape)}
-.tag img{margin-top:18px;width:100%;aspect-ratio:4/4.4;object-fit:cover;border-radius:1px}
+.tag img{margin-top:18px;width:100%;aspect-ratio:4/4.2;object-fit:cover;border-radius:1px;filter:saturate(.8) contrast(1.04)}
 .tag figcaption{display:grid;gap:4px;margin-top:14px;font-size:15px;line-height:1.4}
 .tag .tag-k{font-size:13px;color:var(--muted)}
 .tag b{font-family:var(--display);font-weight:400;font-size:20px;line-height:1.2}
 .tag figcaption span:last-child{color:var(--muted);border-top:2px dashed var(--thread);padding-top:10px;margin-top:6px}
-.phone{border-radius:40px;background:#0d1117;padding:11px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 50px 90px -40px rgba(0,0,0,.8)}
-.screen{border-radius:30px;overflow:hidden;background:#e9e3da;color:#111;font-size:14px}
-.chat-top{background:#202c33;color:#fff;padding:16px 14px 12px;display:flex;align-items:center;gap:10px}
-.chat-top .av{width:34px;height:34px;border-radius:50%;background:var(--tape);color:var(--ink);display:grid;place-items:center;font:600 12px var(--text)}
-.chat-top b{display:block;font-weight:600;font-size:14px;line-height:1.2}
-.chat-top small{opacity:.6;font-size:11px}
-.chat{padding:14px 12px 18px;display:flex;flex-direction:column;gap:8px;min-height:400px}
-.bub{max-width:84%;padding:8px 11px 5px;border-radius:12px;line-height:1.4;box-shadow:0 1px 1px rgba(0,0,0,.08);opacity:0;transform:translateY(8px);transition:opacity .45s var(--ease),transform .45s var(--ease)}
-.bub time{display:block;text-align:right;font-size:10px;opacity:.5}
-.bub.me{align-self:flex-end;background:#d9fdd3;border-top-right-radius:3px}
-.bub.they{align-self:flex-start;background:#fff;border-top-left-radius:3px}
-.bub.photo{padding:4px;width:54%}
-.bub.photo img{border-radius:9px;aspect-ratio:4/5;object-fit:cover;width:100%}
-.phone.play .bub{opacity:1;transform:none}
-.phone-note{text-align:center;font-size:13px;color:var(--on-suit-muted);margin-top:14px}
-@media (prefers-reduced-motion:reduce){.bub{opacity:1;transform:none}}
-@media (max-width:900px){.pp-grid{grid-template-columns:1fr}}
-@media (max-width:480px){.steps li{grid-template-columns:44px minmax(0,1fr)}.steps .n{font-size:34px}.msg-btn{flex:1 1 100%}}
+@media (max-width:860px){.tag{max-width:280px;margin-top:64px}.tag::before{height:44px}}
+@media (max-width:480px){.steps li{grid-template-columns:40px minmax(0,1fr);gap:12px}.steps .n{font-size:32px}}
 
 /* services */
-.svc-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:start}
-.svc-frame{position:sticky;top:96px;aspect-ratio:4/5;overflow:hidden;border-radius:2px;background:var(--paper-2)}
-.svc-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s}
-.svc-frame img.on{opacity:1}
-.svc-frame figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 20px 16px;color:#fff;font-size:14px;background:linear-gradient(transparent,rgba(28,32,38,.6))}
 .svc{list-style:none}
 .svc li{border-top:1px solid var(--rule)}
 .svc li:last-child{border-bottom:1px solid var(--rule)}
-.svc button{width:100%;text-align:left;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;align-items:baseline;padding:26px 0}
-.svc h3{font-size:clamp(26px,2.8vw,38px);transition:color .2s}
-.svc p{grid-column:1/2;color:var(--muted);font-size:16px;max-width:34em}
+.svc button{position:relative;width:100%;text-align:left;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;align-items:baseline;padding:24px 0;transition:padding-left .35s var(--ease)}
+.svc p{grid-column:1;color:var(--muted);font-size:16px;line-height:1.55;max-width:34em}
 .svc .ask{grid-row:1/3;grid-column:2;align-self:center;font-size:15px;font-weight:600;color:var(--suit);border-bottom:1.5px solid var(--tape);padding-bottom:2px;white-space:nowrap}
-
-.svc .thumb{display:none}
-.svc-more{margin-top:28px;color:var(--muted)}
-.svc-more button{color:var(--ink);font-weight:600;border-bottom:1.5px solid var(--tape)}
+.svc-more{margin-top:24px;font-size:15px;color:var(--muted)}
+.svc-more button{color:var(--ink);font-weight:600;border-bottom:1.5px solid var(--tape);padding:10px 0}
+.svc-frame{position:sticky;top:96px;aspect-ratio:4/5;overflow:hidden;border-radius:2px;background:var(--paper-2)}
+.svc-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s;filter:saturate(.8) contrast(1.04)}
+.svc-frame img.on{opacity:1}
+@media (min-width:861px){
+  .svc button::before{content:"";position:absolute;left:0;top:28px;bottom:28px;border-left:2px dashed var(--thread);opacity:0;transition:opacity .25s}
+  .svc button.cur{padding-left:28px}
+  .svc button.cur::before{opacity:1}
+  .svc .ask{opacity:0;transition:opacity .25s}
+  .svc button.cur .ask,.svc button:focus-visible .ask{opacity:1}
+}
 @media (max-width:860px){
-  .svc-grid{grid-template-columns:1fr}
   .svc-frame{display:none}
-  .svc button{grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:20px 0}
-  .svc h3{font-size:24px}
-  .svc p{grid-column:1;font-size:15px}
+  .svc button{gap:4px 16px;padding:20px 0}
+  .svc p{font-size:15px}
   .svc .ask{display:none}
   .svc button::after{content:"";grid-column:2;grid-row:1/3;align-self:center;width:10px;height:10px;border-right:1.5px solid var(--muted);border-top:1.5px solid var(--muted);transform:rotate(45deg)}
 }
 
-/* facts */
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,56px)}
-.facts h3{font-size:clamp(22px,2vw,28px);margin-bottom:10px}
-.facts p{color:var(--muted);font-size:16px}
-.facts a{color:var(--ink)}
-@media (max-width:820px){.facts{grid-template-columns:1fr}}
-
-/* gallery strip */
-.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;--edge:max(var(--gut),calc((100vw - var(--max))/2 + var(--gut)));padding:0 var(--edge) 18px;scroll-padding-inline:var(--edge);scrollbar-width:thin;scrollbar-color:var(--thread) var(--rule);-webkit-overflow-scrolling:touch}
-.strip::-webkit-scrollbar{height:2px}
-.strip::-webkit-scrollbar-track{background:var(--rule)}
-.strip::-webkit-scrollbar-thumb{background:var(--thread)}
-.strip figure{flex:none;width:clamp(240px,30vw,400px);scroll-snap-align:start}
-.strip figure.wide{width:clamp(300px,46vw,620px)}
-.strip img{width:100%;height:clamp(300px,36vw,500px);object-fit:cover;border-radius:2px;background:var(--paper-2)}
-.strip figcaption{font-size:15px;color:var(--muted);margin-top:12px}
-.demo-flag{display:inline-block;font-size:14px;color:var(--muted);background:var(--paper-2);border-radius:6px;padding:4px 10px}
-
-/* reviews */
-.revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
-.rev{border-top:2px dashed var(--thread);padding-top:22px}
-.rev blockquote{font-family:var(--display);font-size:clamp(20px,1.7vw,24px);line-height:1.35}
-.rev footer{margin-top:16px;font-size:15px;color:var(--muted)}
-.rev footer b{color:var(--ink);font-weight:600}
-@media (max-width:900px){.revs{grid-template-columns:1fr}}
-
-/* faq */
-.faq{max-width:900px}
+/* faq + rating */
 .faq details{border-top:1px solid var(--rule)}
 .faq details:last-child{border-bottom:1px solid var(--rule)}
-.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:24px 0;font-family:var(--display);font-size:clamp(21px,2vw,26px);line-height:1.2}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:24px 0;font-family:var(--display);font-size:clamp(21px,1.9vw,26px);line-height:1.2;text-wrap:balance;transition:color .2s}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font-family:var(--text);font-size:28px;line-height:1;color:var(--muted);transition:transform .3s var(--ease)}
+.faq summary::after{content:"+";flex:none;font-family:var(--text);font-size:28px;line-height:1;color:var(--muted);transition:transform .3s var(--ease)}
+.faq summary:hover{color:var(--suit)}
+.faq details[open] summary{color:var(--thread)}
 .faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{padding:0 40px 26px 0;max-width:42em}
+.faq details p{padding:0 40px 24px 0;font-size:16px;line-height:1.55;max-width:40em}
+.score{border-top:2px dashed var(--thread);padding-top:24px;position:sticky;top:96px}
+.score-num{font-family:var(--display);font-size:clamp(64px,7vw,96px);line-height:.9;letter-spacing:-.02em}
+.score-num span{font-size:.4em;color:var(--muted);letter-spacing:0;margin-left:6px}
+.score-k{margin:12px 0 24px;color:var(--muted);font-size:15px;line-height:1.45}
+.score .btn{width:100%}
+.score-note{margin-top:16px;font-size:13px;color:var(--muted)}
+@media (max-width:860px){.score{position:static}}
+@media (max-width:860px){.faq summary{padding:20px 0}}
 
 /* contacts */
-.ct-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px)}
-.ct dl{display:grid;gap:26px}
+.ct dl{display:grid;gap:24px}
+.ct dl>div{padding-top:18px;border-top:1px solid var(--rule-suit)}
 .ct dt{font-size:15px;color:var(--on-suit-muted);margin-bottom:4px}
 .ct dd{font-family:var(--display);font-size:clamp(22px,2.2vw,28px);line-height:1.25}
 .ct dd a{text-decoration:none;border-bottom:1.5px solid var(--tape)}
-.ct dd small{display:block;font-family:var(--text);font-size:15px;color:var(--on-suit-muted);margin-top:4px}
-.map{position:relative;min-height:440px;border-radius:2px;overflow:hidden;background:var(--suit-2)}
-.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-@media (max-width:900px){.ct-grid{grid-template-columns:1fr}.map{min-height:320px}}
+.ct dd a[href^="tel"]{display:inline-block;font-size:clamp(30px,3.2vw,44px);letter-spacing:-.01em;padding-top:4px}
+.ct dd small{display:block;font-family:var(--text);font-size:15px;color:var(--on-suit-muted);margin-top:6px}
+.msg-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:32px}
+.msg-btn{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 16px 0 9px;border-radius:3px;background:rgba(233,237,241,.08);border:1px solid var(--rule-suit);color:var(--on-suit);font-weight:600;text-decoration:none;transition:background .25s,border-color .25s}
+.msg-btn:hover{background:rgba(233,237,241,.16);border-color:var(--on-suit-muted)}
+.msg-ic{width:38px;height:38px;border-radius:3px;display:grid;place-items:center;flex:none;border:1px solid currentColor}
+.map{position:relative;min-height:460px;align-self:stretch;border-radius:2px;overflow:hidden;background:var(--suit-2)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.45) contrast(1.02)}
+.map-go{position:absolute;left:12px;bottom:12px;z-index:1;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:3px;background:var(--tape);color:var(--ink);font-weight:600;font-size:15px;text-decoration:none;box-shadow:0 2px 0 rgba(0,0,0,.2)}
+.map-go:hover{background:var(--chalk)}
+@media (max-width:860px){.map{min-height:0;aspect-ratio:1/1}}
+@media (max-width:480px){.msg-row{grid-template-columns:minmax(0,1fr)}}
 
 /* footer */
-.ftr{padding:32px 0;font-size:15px;color:var(--muted)}
-.ftr .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
-.demo-note{background:var(--ink);color:var(--paper);text-align:center;font-size:14px;padding:14px var(--gut)}
-.demo-note a{color:var(--tape)}
+.ftr{background:var(--suit);color:var(--on-suit-muted);border-top:1px solid var(--rule-suit);padding:40px 0;font-size:15px;line-height:1.6}
+.ftr .wrap{display:grid;grid-template-columns:var(--cols);column-gap:var(--colgap);row-gap:28px;align-items:start}
+.ftr .brand-word{color:var(--on-suit)}
+.ftr .brand-sub{color:var(--on-suit-muted);border-color:var(--rule-suit)}
+.ftr a{color:var(--on-suit);text-decoration:none}
+.ftr-fine{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:20px;border-top:1px solid var(--rule-suit);font-size:13px}
+.ftr-fine a{border-bottom:1px solid var(--rule-suit)}
+@media (max-width:860px){.ftr .wrap{grid-template-columns:minmax(0,1fr)}.ftr{padding-bottom:calc(104px + env(safe-area-inset-bottom))}}
 
 /* mobile bar */
 .mbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:45;display:none;gap:8px;transform:translateY(150%);transition:transform .4s var(--ease)}
 .mbar.on{transform:none}
-.mbar .btn{flex:1;white-space:nowrap;font-size:15px;box-shadow:0 12px 30px -10px rgba(28,32,38,.5)}
+.mbar .btn{flex:1;white-space:nowrap;font-size:15px}
+.mbar .btn-main{background:var(--ink);box-shadow:0 0 0 1px rgba(241,230,184,.35),0 12px 30px -10px rgba(28,32,38,.5)}
 .mbar .call{flex:none;width:56px;padding:0;background:var(--chalk);border:1px solid var(--rule)}
-@media (max-width:860px){.mbar{display:flex}footer .demo-note{padding-bottom:calc(96px + env(safe-area-inset-bottom))}}
+@media (max-width:860px){.mbar{display:flex}}
 
 /* messenger sheet */
 dialog.sheet{margin:auto;border:0;padding:0;background:var(--paper);color:var(--ink);width:min(440px,calc(100% - 24px));border-radius:6px;box-shadow:0 40px 80px -30px rgba(0,0,0,.5)}
@@ -286,89 +269,36 @@ dialog.sheet[open]{animation:pop .35s var(--ease)}
 .sheet .hint{color:var(--muted);font-size:15px;margin-bottom:18px}
 .sheet .svc-name{color:var(--ink);font-weight:600}
 .opts{display:grid;gap:8px}
-.opt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:12px 14px;border-radius:4px;background:var(--chalk);border:1px solid var(--rule);text-decoration:none;transition:border-color .2s,background .2s}
+.opt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:12px 14px;border-radius:4px;background:var(--chalk);border:1px solid var(--rule);text-decoration:none;transition:border-color .2s}
 .opt:hover{border-color:var(--ink)}
+.opt:focus-visible{outline-offset:-2px}
 .opt b{display:block;font-weight:600}
 .opt small{display:block;color:var(--muted);font-size:13px;line-height:1.35}
-.opt .msg-ic{width:42px;height:42px}
-.opt.done{border-color:#2f8f4e;background:#eef8f0}
+.opt .msg-ic{width:42px;height:42px;background:var(--suit);border-color:var(--suit);color:var(--chalk)}
+.opt:hover .msg-ic{background:var(--ink)}
 .x{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:var(--muted);font-size:24px;line-height:1}
 .x:hover{background:var(--paper-2);color:var(--ink)}
 @media (max-width:600px){
   dialog.sheet{margin:auto 0 0;width:100%;max-width:100%;border-radius:10px 10px 0 0}
   dialog.sheet[open]{animation:up .35s var(--ease)}
   .sheet-in{padding-bottom:calc(22px + env(safe-area-inset-bottom))}
+  .sheet-in::before{content:"";display:block;width:40px;height:4px;border-radius:2px;background:var(--rule);margin:-12px auto 16px}
 }
 @keyframes up{from{transform:translateY(100%)}to{transform:none}}
-@media (prefers-reduced-motion:reduce){dialog.sheet[open]{animation:none}}
 
-/* ---- pass 2 ---- */
-.hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,.62fr);grid-template-areas:"h h" "t p";gap:clamp(28px,3.5vw,48px) clamp(28px,5vw,72px)}
-.hero h1{grid-area:h;font-size:clamp(36px,5.2vw,76px);line-height:1}
-.hero h1 span{display:block}
-.hero-text{grid-area:t;padding-bottom:8px}
-.hero .lede{margin:0 0 34px}
-.hero-photo{grid-area:p;aspect-ratio:1/1;max-height:520px}
-.hero-photo img{object-position:50% 62%}
-@media (max-width:860px){.hero-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"h" "t" "p"}.hero-photo{aspect-ratio:4/3}}
-@media (max-width:480px){.hero-cta .btn{flex:1 1 100%}}
-
-.ct dl>div{padding-top:18px;border-top:1px solid var(--rule-suit)}
-.ct dd a[href^="tel"]{font-size:clamp(30px,3.2vw,44px);letter-spacing:-.01em}
-.ct .msg-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:560px}
-@media (max-width:480px){.ct .msg-row{grid-template-columns:minmax(0,1fr)}}
-.ct .msg-btn{flex:none}
-.map iframe{filter:grayscale(.85) contrast(1.05)}
-.ftr{background:var(--suit);color:var(--on-suit-muted);border-top:1px solid var(--rule-suit);padding:28px 0}
-.ftr .wrap{align-items:baseline}
-.ftr a{color:var(--on-suit);text-decoration:none}
-.ftr .brand span{color:var(--on-suit-muted)}
-
-@media (min-width:861px){
-  .svc button{position:relative;transition:padding-left .35s var(--ease)}
-  .svc button::before{content:"";position:absolute;left:0;top:30px;bottom:30px;border-left:2px dashed var(--thread);opacity:0;transition:opacity .25s}
-  .svc button.cur{padding-left:28px}
-  .svc button.cur::before{opacity:1}
-  .svc .ask{opacity:0;transition:opacity .25s}
-  .svc button.cur .ask,.svc button:focus-visible .ask{opacity:1}
+.hero-photo img{filter:saturate(.8) contrast(1.04)}
+@media (prefers-reduced-motion:reduce){
+  .tape svg{transition:none;transform:none}
+  .svc button{transition:none}
+  dialog.sheet[open]{animation:none}
 }
-.svc-frame figcaption{left:12px;right:auto;bottom:12px;padding:6px 10px;background:var(--paper);color:var(--muted);font-size:13px;line-height:1.3;border-radius:2px}
-
-.hero-photo img,.svc-frame img,.strip img,.tag img{filter:saturate(.8) contrast(1.04)}
-
-h1,h2,h3,.faq summary,.rev blockquote{text-wrap:balance}
-p,dd,figcaption{text-wrap:pretty}
-.steps .n{font-variant-numeric:lining-nums}
-
-.tag::before{content:"";position:absolute;left:50%;bottom:calc(100% - 17px);height:64px;border-left:1.5px solid var(--tape);transform:rotate(-4deg);transform-origin:bottom;opacity:.85}
-@media (max-width:900px){.tag{margin-top:24px}.tag::before{height:44px}}
-
-.on-suit :focus-visible{outline-color:var(--tape)}
-.opt:focus-visible{outline-offset:-2px}
-.opt .msg-ic{background:var(--suit);border-color:var(--suit);color:var(--chalk)}
-.opt:hover .msg-ic{background:var(--ink)}
-.opt.done .msg-ic{background:#2f8f4e;border-color:#2f8f4e}
-@media (max-width:600px){.sheet-in::before{content:"";display:block;width:40px;height:4px;border-radius:2px;background:var(--rule);margin:-12px auto 16px}}
-
-#services{padding-bottom:clamp(56px,7vw,96px)}
-#works,#reviews,#faq{padding-top:0}
-#reviews .wrap,#faq .wrap{border-top:1px solid var(--rule);padding-top:clamp(56px,7vw,96px)}
-#works{padding-bottom:clamp(64px,8vw,112px)}
-
-.hdr .btn{border-radius:3px}
-.btn-line{border-width:1px}
-.faq summary:hover{color:var(--suit)}
-.faq details[open] summary{color:var(--thread)}
-.rev footer b{font-family:var(--display);font-weight:400;font-size:17px}
-@media (prefers-reduced-motion:reduce){.svc button{transition:none}}
-.mbar .btn-main{background:var(--ink);box-shadow:0 0 0 1px rgba(241,230,184,.35),0 12px 30px -10px rgba(28,32,38,.5)}
 </style>
 </head>
 <body>
 
 <header class="hdr" id="hdr">
   <div class="wrap">
-    <a class="brand" href="#top">Ателье «Айза» <span>на Нижегородской</span></a>
+    <a class="brand" href="#top" aria-label="Ателье «Айза» на Нижегородской, наверх"><span class="brand-word">Айза</span><span class="brand-sub">ателье<br>на&nbsp;Нижегородской</span></a>
     <div class="hdr-right">
       <a class="hdr-tel" href="tel:+79670355522">+7 967 035-55-22</a>
       <button class="btn btn-main js-ask" type="button">Узнать цену</button>
@@ -390,7 +320,7 @@ p,dd,figcaption{text-wrap:pretty}
         </button>
         <a class="btn btn-line" href="tel:+79670355522">Позвонить</a>
       </div>
-      <a class="rating" href="https://yandex.ru/maps/?text=%D0%90%D1%82%D0%B5%D0%BB%D1%8C%D0%B5%20%D0%9D%D0%B8%D0%B6%D0%B5%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%2029-33%D1%817" target="_blank" rel="noopener">
+      <a class="rating" href="https://yandex.ru/maps/org/atelier/192716697208/reviews/" target="_blank" rel="noopener">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg>
         <span><b>4,5</b> на Яндекс Картах, 39 оценок</span>
       </a>
@@ -410,19 +340,19 @@ p,dd,figcaption{text-wrap:pretty}
       <h2>Цена по фото, ещё до&nbsp;визита</h2>
       <p class="lede">У каждой вещи своя ткань и сложность, поэтому мы не пишем «цену от». Мастер посмотрит фото и назовёт точную стоимость и срок.</p>
     </div>
-    <div class="pp-grid">
+    <div class="split">
       <div>
         <ol class="steps">
           <li><span class="n">1</span><div><h3>Сфотографируйте вещь</h3><p>Целиком и крупно то место, которое нужно изменить. Добавьте пару слов: «укоротить на 3 см», «заменить молнию».</p></div></li>
           <li><span class="n">2</span><div><h3>Отправьте туда, где вам удобно</h3><p>WhatsApp или Telegram. Мастер ответит ценой и сроком.</p></div></li>
-          <li><span class="n">3</span><div><h3>Принесите на Нижегородскую, 29</h3><p>Рядом с метро. Сделаем к оговорённому сроку.</p></div></li>
+          <li><span class="n">3</span><div><h3>Принесите на Нижегородскую, 29-33с7</h3><p>Пн–пт с 11 до 19, в субботу с 11 до 18. Сделаем к оговорённому сроку.</p></div></li>
         </ol>
-        <div style="margin-top:36px"><button class="btn btn-main js-ask" type="button">Выбрать мессенджер и отправить фото</button></div>
+        <div class="pp-cta"><button class="btn btn-main js-ask" type="button">Отправить фото мастеру</button></div>
       </div>
       <figure class="tag">
         <span class="hole" aria-hidden="true"></span>
         <img src="img/thumb.webp" alt="Тёмно-синий пиджак на плечиках" width="400" height="600" loading="lazy">
-        <figcaption><span class="tag-k">Квитанция, пример</span><b>Пиджак: укоротить рукава на 2 см</b><span>Фото получено. Цену и срок мастер пришлёт ответом в мессенджер.</span></figcaption>
+        <figcaption><span class="tag-k">Заявка по фото</span><b>Пиджак: укоротить рукава на 2 см</b><span>Фото получено. Цену и срок мастер пришлёт ответом в мессенджер.</span></figcaption>
       </figure>
     </div>
   </div>
@@ -431,20 +361,10 @@ p,dd,figcaption{text-wrap:pretty}
 <section class="sec" id="services">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Ремонт и подгонка одежды рядом с&nbsp;метро</h2>
+      <h2>Ремонт, подгонка и пошив одежды</h2>
       <p class="lede">От подшива джинсов до пошива по меркам. Нажмите на услугу, выберите мессенджер, и сообщение уже будет готово.</p>
     </div>
-    <div class="svc-grid">
-      <figure class="svc-frame" id="svcFrame">
-        <img class="on" src="img/s-fit.webp" alt="" data-k="fit">
-        <img src="img/s-hem.webp" alt="" data-k="hem" loading="lazy">
-        <img src="img/s-coat.webp" alt="" data-k="sleeve" loading="lazy">
-        <img src="img/s-zip.webp" alt="" data-k="zip" loading="lazy">
-        <img src="img/s-repair.webp" alt="" data-k="repair" loading="lazy">
-        <img src="img/g-rack.webp" alt="" data-k="coat" loading="lazy">
-        <img src="img/s-sew.webp" alt="" data-k="sew" loading="lazy">
-        <figcaption>Фото для демо</figcaption>
-      </figure>
+    <div class="split">
       <div>
         <ul class="svc" id="svc">
           <li><button type="button" class="js-ask cur" data-k="fit" data-svc="подгонка по фигуре"><h3>Подгонка по фигуре</h3><p>Ушить или расширить платье, пиджак, брюки, рубашку, чтобы вещь сидела как сшитая на вас.</p><span class="ask">Узнать цену</span></button></li>
@@ -457,36 +377,15 @@ p,dd,figcaption{text-wrap:pretty}
         </ul>
         <p class="svc-more">Не нашли свою задачу? <button type="button" class="js-ask">Пришлите фото</button>, и мы скажем, сможем ли помочь.</p>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="works">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Работы</h2>
-      <p class="lede">Пиджаки, пальто, брюки, платья: от подшива до пошива. Здесь фото для демо, со временем их можно заменить снимками ваших работ.</p>
-    </div>
-  </div>
-  <div class="strip" tabindex="0" aria-label="Примеры работ, листаются вбок">
-    <figure class="wide"><img src="img/g-needle.webp" alt="Игла швейной машины крупным планом" loading="lazy"><figcaption>Игла швейной машины</figcaption></figure>
-    <figure class="wide"><img src="img/g-machine.webp" alt="Швейная машина за работой" loading="lazy"><figcaption>Швейная машина</figcaption></figure>
-    <figure><img src="img/g-tape.webp" alt="Сантиметровая лента и ножницы" loading="lazy"><figcaption>Сантиметровая лента</figcaption></figure>
-    <figure class="wide"><img src="img/g-weave.webp" alt="Молния на плотной ткани" loading="lazy"><figcaption>Ткань крупным планом</figcaption></figure>
-    <figure><img src="img/g-hangers.webp" alt="Деревянные плечики" loading="lazy"><figcaption>Плечики</figcaption></figure>
-  </div>
-</section>
-
-<section class="sec" id="reviews">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Отзывы</h2>
-      <p class="lede">Это примеры для демо. Настоящие отзывы можно <a href="https://yandex.ru/maps/?text=%D0%90%D1%82%D0%B5%D0%BB%D1%8C%D0%B5%20%D0%9D%D0%B8%D0%B6%D0%B5%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%2029-33%D1%817" target="_blank" rel="noopener">почитать на Яндекс Картах</a>: 4,5 по 39 оценкам.</p>
-    </div>
-    <div class="revs">
-      <figure class="rev"><blockquote>Отправила фото брюк вечером, утром уже знала цену. Укоротили аккуратно, шов как родной.</blockquote><footer><b>Анна</b>, пример отзыва</footer></figure>
-      <figure class="rev"><blockquote>Поменяли молнию на любимой куртке, думал, придётся покупать новую. Удобно, что рядом с метро.</blockquote><footer><b>Дмитрий</b>, пример отзыва</footer></figure>
-      <figure class="rev"><blockquote>Ушили платье к празднику, сидит идеально. Всё объяснили и не навязывали лишнего.</blockquote><footer><b>Мария</b>, пример отзыва</footer></figure>
+      <figure class="svc-frame" id="svcFrame" aria-hidden="true">
+        <img class="on" src="img/s-fit.webp" alt="" data-k="fit">
+        <img src="img/s-hem.webp" alt="" data-k="hem" loading="lazy">
+        <img src="img/s-coat.webp" alt="" data-k="sleeve" loading="lazy">
+        <img src="img/s-zip.webp" alt="" data-k="zip" loading="lazy">
+        <img src="img/s-repair.webp" alt="" data-k="repair" loading="lazy">
+        <img src="img/g-rack.webp" alt="" data-k="coat" loading="lazy">
+        <img src="img/s-sew.webp" alt="" data-k="sew" loading="lazy">
+      </figure>
     </div>
   </div>
 </section>
@@ -494,12 +393,20 @@ p,dd,figcaption{text-wrap:pretty}
 <section class="sec" id="faq">
   <div class="wrap">
     <div class="sec-head"><h2>Вопросы</h2></div>
-    <div class="faq">
-      <details><summary>Сколько стоит ремонт или подгонка?</summary><p>Цена зависит от вещи, ткани и объёма работы. Пришлите фото в WhatsApp или Telegram на номер +7 967 035-55-22, и мастер назовёт точную стоимость и срок.</p></details>
-      <details><summary>Где находится ателье?</summary><p>Москва, Нижегородская улица, 29-33с7, Нижегородский район, рядом с метро «Нижегородская».</p></details>
-      <details><summary>Когда работает ателье?</summary><p>С понедельника по пятницу с 11:00 до 19:00, в субботу с 11:00 до 18:00. Воскресенье — выходной. Фото вещи можно прислать в WhatsApp или Telegram заранее.</p></details>
-      <details><summary>Что нужно сфотографировать?</summary><p>Вещь целиком и крупно место, которое нужно изменить: длину, молнию, шов. Добавьте пару слов о задаче.</p></details>
-      <details><summary>Шьёте ли вы на заказ?</summary><p>Да. Пришлите эскиз или фото модели, обсудим ткань, мерки и сроки.</p></details>
+    <div class="split">
+      <div class="faq">
+        <details><summary>Сколько стоит ремонт или подгонка?</summary><p>Цена зависит от вещи, ткани и объёма работы. Пришлите фото в WhatsApp или Telegram на номер +7 967 035-55-22, и мастер назовёт точную стоимость и срок.</p></details>
+        <details><summary>Где находится ателье?</summary><p>Москва, Нижегородская улица, 29-33с7, Нижегородский район, у метро «Нижегородская».</p></details>
+        <details><summary>Когда работает ателье?</summary><p>С понедельника по пятницу с 11:00 до 19:00, в субботу с 11:00 до 18:00. Воскресенье — выходной. Фото вещи можно прислать в WhatsApp или Telegram заранее.</p></details>
+        <details><summary>Что нужно сфотографировать?</summary><p>Вещь целиком и крупно место, которое нужно изменить: длину, молнию, шов. Добавьте пару слов о задаче.</p></details>
+        <details><summary>Шьёте ли вы на заказ?</summary><p>Да. Пришлите эскиз или фото модели, обсудим ткань, мерки и сроки.</p></details>
+      </div>
+      <aside class="score" aria-label="Рейтинг ателье на Яндекс Картах">
+        <p class="score-num">4,5<span>из 5</span></p>
+        <p class="score-k">на Яндекс Картах, 39 оценок</p>
+        <a class="btn btn-line" href="https://yandex.ru/maps/org/atelier/192716697208/reviews/" target="_blank" rel="noopener">Читать отзывы на Яндекс Картах</a>
+        <p class="score-note">Уже были у нас? Оставьте отзыв там же, он поможет другим выбрать ателье.</p>
+      </aside>
     </div>
   </div>
 </section>
@@ -507,28 +414,34 @@ p,dd,figcaption{text-wrap:pretty}
 <section class="sec suit on-suit ct" id="contacts">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Ателье у&nbsp;метро «Нижегородская»</h2>
-      <p class="lede">Перед визитом напишите: заодно сразу узнаете цену.</p>
+      <h2>Нижегородская ул., 29-33с7</h2>
+      <p class="lede">Напишите перед визитом: сразу узнаете цену и срок.</p>
     </div>
-    <div class="ct-grid">
+    <div class="split">
       <div>
         <dl>
-          <div><dt>Адрес</dt><dd>Москва, Нижегородская ул., 29-33с7<small>Нижегородский район, рядом с метро «Нижегородская»</small></dd></div>
+          <div><dt>Адрес</dt><dd>Москва, Нижегородская ул., 29-33с7<small>Нижегородский район, метро «Нижегородская»</small></dd></div>
           <div><dt>Телефон и мессенджеры</dt><dd><a href="tel:+79670355522">+7 967 035-55-22</a><small>WhatsApp, Telegram и звонки</small></dd></div>
           <div><dt>Часы работы</dt><dd>Пн–пт 11:00–19:00<br>Сб 11:00–18:00<small>воскресенье — выходной</small></dd></div>
         </dl>
-        <div class="msg-row" id="msgRow2"></div>
+        <div class="msg-row" id="msgRow"></div>
       </div>
-      <div class="map"><iframe title="Ателье на карте" loading="lazy" src="https://yandex.ru/map-widget/v1/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%9D%D0%B8%D0%B6%D0%B5%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2029-33%D1%817&z=16"></iframe></div>
+      <div class="map">
+        <iframe title="Ателье «Айза» на карте" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=37.7080%2C55.7306%2C37.7200%2C55.7356&amp;layer=mapnik&amp;marker=55.733088%2C37.714037"></iframe>
+        <a class="map-go" href="https://yandex.ru/maps/org/atelier/192716697208/?rtext=~55.733088%2C37.714037" target="_blank" rel="noopener">Маршрут в Яндекс Картах</a>
+      </div>
     </div>
   </div>
 </section>
 
 </main>
 
-<footer>
-  <div class="ftr"><div class="wrap"><a class="brand" href="#top">Ателье «Айза» <span>на Нижегородской</span></a><span>Москва, Нижегородская ул., 29-33с7</span><a href="tel:+79670355522">+7 967 035-55-22</a></div></div>
-  <div class="demo-note">Демо-сайт студии BLINK — пример того, как может выглядеть ваш сайт. <a href="https://xn--90aogcl.site" target="_blank" rel="noopener">блинк.site</a></div>
+<footer class="ftr">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Ателье «Айза», наверх"><span class="brand-word">Айза</span><span class="brand-sub">ателье<br>на&nbsp;Нижегородской</span></a>
+    <p>Москва, Нижегородская ул., 29-33с7<br>Пн–пт 11:00–19:00, сб 11:00–18:00, вс выходной<br><a href="tel:+79670355522">+7 967 035-55-22</a></p>
+    <p class="ftr-fine"><span>© 2026 Ателье «Айза»</span><span>Фотографии: Unsplash. Сайт сделан в студии <a href="https://xn--90aogcl.site" target="_blank" rel="noopener">BLINK</a></span></p>
+  </div>
 </footer>
 
 <div class="mbar" id="mbar">
@@ -550,36 +463,26 @@ p,dd,figcaption{text-wrap:pretty}
 
 <script>
 (function(){
-  var PHONE='79670355522', PHONE_H='+7 967 035-55-22';
+  var PHONE='79670355522', PHONE_H='+7 967 035-55-22', TG='https://t.me/+'+PHONE;
   var IC={
-    wa:'<span class="msg-ic ic-wa"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.7 17.8L0 24l6.3-1.7A11.8 11.8 0 0 0 24 12c0-3.2-1.2-6.2-3.5-8.4z"/></svg></span>',
-    tg:'<span class="msg-ic ic-tg"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3z"/></svg></span>',
-    max:'<span class="msg-ic ic-max"><span>MAX</span></span>',
-    tel:'<span class="msg-ic ic-tel"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>'
+    wa:'<span class="msg-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.7 17.8L0 24l6.3-1.7A11.8 11.8 0 0 0 24 12c0-3.2-1.2-6.2-3.5-8.4z"/></svg></span>',
+    tg:'<span class="msg-ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3z"/></svg></span>',
+    tel:'<span class="msg-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>'
   };
   function waUrl(svc){
     var t='Здравствуйте! '+(svc?('Интересует: '+svc+'. '):'')+'Хочу узнать цену, отправляю фото вещи:';
     return 'https://wa.me/'+PHONE+'?text='+encodeURIComponent(t);
   }
-  var TG='https://t.me/+'+PHONE;
 
-  function copyPhone(el){
-    var done=function(){el.classList.add('done');el.querySelector('small').textContent='Номер '+PHONE_H+' скопирован. Найдите нас в MAX по номеру и отправьте фото.'};
-    if(navigator.clipboard){navigator.clipboard.writeText('+'+PHONE).then(done,done)}else{done()}
-  }
+  document.getElementById('msgRow').innerHTML=
+    '<a class="msg-btn" target="_blank" rel="noopener" href="'+waUrl('')+'">'+IC.wa+'WhatsApp</a>'+
+    '<a class="msg-btn" target="_blank" rel="noopener" href="'+TG+'">'+IC.tg+'Telegram</a>'+
+    '<a class="msg-btn" href="tel:+'+PHONE+'">'+IC.tel+'Позвонить</a>';
 
-  // inline messenger rows (price + contacts)
-  ['msgRow2'].forEach(function(id){
-    var r=document.getElementById(id);if(!r)return;
-    r.innerHTML='<a class="msg-btn" target="_blank" rel="noopener" href="'+waUrl('')+'">'+IC.wa+'WhatsApp</a>'+
-      '<a class="msg-btn" target="_blank" rel="noopener" href="'+TG+'">'+IC.tg+'Telegram</a>'+
-      '<a class="msg-btn" href="tel:+'+PHONE+'">'+IC.tel+'Позвонить</a>';
-  });
-
-  // sheet
   var sheet=document.getElementById('sheet'),opts=document.getElementById('opts'),hint=document.getElementById('sheetHint');
   function openSheet(svc){
-    hint.innerHTML=svc?('Услуга: <span class="svc-name">'+svc+'</span>. Сфотографируйте вещь целиком и место, которое нужно изменить.'):'Сфотографируйте вещь целиком и место, которое нужно изменить.';
+    var base='Сфотографируйте вещь целиком и место, которое нужно изменить.';
+    hint.innerHTML=svc?('Услуга: <span class="svc-name">'+svc+'</span>. '+base):base;
     opts.innerHTML=
       '<a class="opt" target="_blank" rel="noopener" href="'+waUrl(svc)+'">'+IC.wa+'<span><b>WhatsApp</b><small>Откроется чат с готовым сообщением</small></span></a>'+
       '<a class="opt" target="_blank" rel="noopener" href="'+TG+'">'+IC.tg+'<span><b>Telegram</b><small>Откроется чат по номеру '+PHONE_H+'</small></span></a>'+
@@ -605,21 +508,19 @@ p,dd,figcaption{text-wrap:pretty}
   svg.innerHTML=s;
   requestAnimationFrame(function(){requestAnimationFrame(function(){document.documentElement.classList.add('ready')})});
 
-  // services: frame follows hover/focus
-  var frame=document.getElementById('svcFrame');
-  document.querySelectorAll('#svc button').forEach(function(b){
+  // services: photo follows hover/focus
+  var frame=document.getElementById('svcFrame'),btns=document.querySelectorAll('#svc button');
+  btns.forEach(function(b){
     function show(){
-      document.querySelectorAll('#svc button').forEach(function(x){x.classList.toggle('cur',x===b)});
+      btns.forEach(function(x){x.classList.toggle('cur',x===b)});
       frame.querySelectorAll('img').forEach(function(im){im.classList.toggle('on',im.dataset.k===b.dataset.k)});
     }
     b.addEventListener('mouseenter',show);b.addEventListener('focus',show);
   });
 
-  // header + mobile bar
   var hdr=document.getElementById('hdr'),mbar=document.getElementById('mbar');
   function onScroll(){var y=scrollY;hdr.classList.toggle('scrolled',y>10);mbar.classList.toggle('on',y>380)}
   addEventListener('scroll',onScroll,{passive:true});onScroll();
-
 })();
 </script>
 </body>
