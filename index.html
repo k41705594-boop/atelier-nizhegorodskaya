@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ателье на Нижегородской — ремонт и подгонка одежды у метро «Нижегородская», Москва</title>
-<meta name="description" content="Ателье на Нижегородской улице, 29-33с7, рядом с метро «Нижегородская». Подгонка по фигуре, укорачивание брюк и рукавов, замена молнии, ремонт верхней одежды и пошив. Пришлите фото в WhatsApp, Telegram или MAX — мастер назовёт цену.">
+<meta name="description" content="Ателье на Нижегородской улице, 29-33с7, рядом с метро «Нижегородская». Подгонка по фигуре, укорачивание брюк и рукавов, замена молнии, ремонт верхней одежды и пошив. Пришлите фото в WhatsApp или Telegram — мастер назовёт цену. Пн–пт 11:00–19:00, сб 11:00–18:00.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#1f2b38">
 <meta property="og:type" content="website">
@@ -35,6 +35,10 @@
     "addressCountry": "RU"
   },
   "areaServed": "Москва, Нижегородский район",
+  "openingHoursSpecification": [
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"11:00","closes":"19:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"11:00","closes":"18:00"}
+  ],
   "makesOffer": [
     {"@type":"Offer","itemOffered":{"@type":"Service","name":"Подгонка одежды по фигуре"}},
     {"@type":"Offer","itemOffered":{"@type":"Service","name":"Укорачивание брюк и джинсов"}},
@@ -310,7 +314,8 @@ dialog.sheet[open]{animation:pop .35s var(--ease)}
 
 .ct dl>div{padding-top:18px;border-top:1px solid var(--rule-suit)}
 .ct dd a[href^="tel"]{font-size:clamp(30px,3.2vw,44px);letter-spacing:-.01em}
-.ct .msg-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:460px}
+.ct .msg-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:560px}
+@media (max-width:480px){.ct .msg-row{grid-template-columns:minmax(0,1fr)}}
 .ct .msg-btn{flex:none}
 .map iframe{filter:grayscale(.85) contrast(1.05)}
 .ftr{background:var(--suit);color:var(--on-suit-muted);border-top:1px solid var(--rule-suit);padding:28px 0}
@@ -408,7 +413,7 @@ p,dd,figcaption{text-wrap:pretty}
       <div>
         <ol class="steps">
           <li><span class="n">1</span><div><h3>Сфотографируйте вещь</h3><p>Целиком и крупно то место, которое нужно изменить. Добавьте пару слов: «укоротить на 3 см», «заменить молнию».</p></div></li>
-          <li><span class="n">2</span><div><h3>Отправьте туда, где вам удобно</h3><p>WhatsApp, Telegram или MAX. Мастер ответит ценой и сроком.</p></div></li>
+          <li><span class="n">2</span><div><h3>Отправьте туда, где вам удобно</h3><p>WhatsApp или Telegram. Мастер ответит ценой и сроком.</p></div></li>
           <li><span class="n">3</span><div><h3>Принесите на Нижегородскую, 29</h3><p>Рядом с метро. Сделаем к оговорённому сроку.</p></div></li>
         </ol>
         <div style="margin-top:36px"><button class="btn btn-main js-ask" type="button">Выбрать мессенджер и отправить фото</button></div>
@@ -437,7 +442,7 @@ p,dd,figcaption{text-wrap:pretty}
         <img src="img/s-repair.webp" alt="" data-k="repair" loading="lazy">
         <img src="img/g-rack.webp" alt="" data-k="coat" loading="lazy">
         <img src="img/s-sew.webp" alt="" data-k="sew" loading="lazy">
-        <figcaption>Фото для демо, заменим на ваши работы</figcaption>
+        <figcaption>Фото для демо</figcaption>
       </figure>
       <div>
         <ul class="svc" id="svc">
@@ -459,7 +464,7 @@ p,dd,figcaption{text-wrap:pretty}
   <div class="wrap">
     <div class="sec-head">
       <h2>Работы</h2>
-      <p class="lede">Ваши настоящие работы займут эту ленту. Пока здесь фото для демо.</p>
+      <p class="lede">Пиджаки, пальто, брюки, платья: от подшива до пошива. Здесь фото для демо, со временем их можно заменить снимками ваших работ.</p>
     </div>
   </div>
   <div class="strip" tabindex="0" aria-label="Примеры работ, листаются вбок">
@@ -489,8 +494,9 @@ p,dd,figcaption{text-wrap:pretty}
   <div class="wrap">
     <div class="sec-head"><h2>Вопросы</h2></div>
     <div class="faq">
-      <details><summary>Сколько стоит ремонт или подгонка?</summary><p>Цена зависит от вещи, ткани и объёма работы. Пришлите фото в WhatsApp, Telegram или MAX на номер +7 967 035-55-22, и мастер назовёт точную стоимость и срок.</p></details>
+      <details><summary>Сколько стоит ремонт или подгонка?</summary><p>Цена зависит от вещи, ткани и объёма работы. Пришлите фото в WhatsApp или Telegram на номер +7 967 035-55-22, и мастер назовёт точную стоимость и срок.</p></details>
       <details><summary>Где находится ателье?</summary><p>Москва, Нижегородская улица, 29-33с7, Нижегородский район, рядом с метро «Нижегородская».</p></details>
+      <details><summary>Когда работает ателье?</summary><p>С понедельника по пятницу с 11:00 до 19:00, в субботу с 11:00 до 18:00. Воскресенье — выходной. Фото вещи можно прислать в WhatsApp или Telegram заранее.</p></details>
       <details><summary>Что нужно сфотографировать?</summary><p>Вещь целиком и крупно место, которое нужно изменить: длину, молнию, шов. Добавьте пару слов о задаче.</p></details>
       <details><summary>Шьёте ли вы на заказ?</summary><p>Да. Пришлите эскиз или фото модели, обсудим ткань, мерки и сроки.</p></details>
     </div>
@@ -507,8 +513,8 @@ p,dd,figcaption{text-wrap:pretty}
       <div>
         <dl>
           <div><dt>Адрес</dt><dd>Москва, Нижегородская ул., 29-33с7<small>Нижегородский район, рядом с метро «Нижегородская»</small></dd></div>
-          <div><dt>Телефон и мессенджеры</dt><dd><a href="tel:+79670355522">+7 967 035-55-22</a><small>WhatsApp, Telegram, MAX и звонки</small></dd></div>
-          <div><dt>Часы работы</dt><dd>Уточняйте в мессенджере<small>в демо: впишем ваш точный график</small></dd></div>
+          <div><dt>Телефон и мессенджеры</dt><dd><a href="tel:+79670355522">+7 967 035-55-22</a><small>WhatsApp, Telegram и звонки</small></dd></div>
+          <div><dt>Часы работы</dt><dd>Пн–пт 11:00–19:00<br>Сб 11:00–18:00<small>воскресенье — выходной</small></dd></div>
         </dl>
         <div class="msg-row" id="msgRow2"></div>
       </div>
@@ -566,7 +572,6 @@ p,dd,figcaption{text-wrap:pretty}
     var r=document.getElementById(id);if(!r)return;
     r.innerHTML='<a class="msg-btn" target="_blank" rel="noopener" href="'+waUrl('')+'">'+IC.wa+'WhatsApp</a>'+
       '<a class="msg-btn" target="_blank" rel="noopener" href="'+TG+'">'+IC.tg+'Telegram</a>'+
-      '<button class="msg-btn js-ask" type="button" data-only="max">'+IC.max+'MAX</button>'+
       '<a class="msg-btn" href="tel:+'+PHONE+'">'+IC.tel+'Позвонить</a>';
   });
 
@@ -577,9 +582,7 @@ p,dd,figcaption{text-wrap:pretty}
     opts.innerHTML=
       '<a class="opt" target="_blank" rel="noopener" href="'+waUrl(svc)+'">'+IC.wa+'<span><b>WhatsApp</b><small>Откроется чат с готовым сообщением</small></span></a>'+
       '<a class="opt" target="_blank" rel="noopener" href="'+TG+'">'+IC.tg+'<span><b>Telegram</b><small>Откроется чат по номеру '+PHONE_H+'</small></span></a>'+
-      '<button class="opt" type="button" id="optMax">'+IC.max+'<span><b>MAX</b><small>Скопируем номер, чтобы найти нас в MAX</small></span></button>'+
       '<a class="opt" href="tel:+'+PHONE+'">'+IC.tel+'<span><b>Позвонить</b><small>'+PHONE_H+'</small></span></a>';
-    document.getElementById('optMax').addEventListener('click',function(){copyPhone(this)});
     if(sheet.showModal){sheet.showModal()}else{sheet.setAttribute('open','')}
   }
   document.addEventListener('click',function(e){
