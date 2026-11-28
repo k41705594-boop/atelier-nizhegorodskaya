@@ -11,7 +11,13 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Ателье «Айза» на Нижегородской">
 <meta property="og:description" content="Ремонт, подгонка и пошив одежды у метро «Нижегородская». Пришлите фото вещи — мастер назовёт цену и срок.">
-<meta property="og:image" content="img/hero.webp">
+<meta property="og:url" content="https://k41705594-boop.github.io/atelier-nizhegorodskaya/">
+<meta property="og:site_name" content="Ателье «Айза»">
+<meta property="og:image" content="https://k41705594-boop.github.io/atelier-nizhegorodskaya/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ателье «Айза» — подгонка, ремонт и пошив одежды у метро «Нижегородская»">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="ru_RU">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231f2b38'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='30' fill='%23f1e6b8' text-anchor='middle'%3EА%3C/text%3E%3Cpath d='M16 50h6M26 50h6M36 50h6M46 50h4' stroke='%23d0453b' stroke-width='2.4'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,7 +34,8 @@
   "name": "Ателье «Айза»",
   "alternateName": "Ателье на Нижегородской, 29",
   "description": "Ателье по пошиву и ремонту одежды: подгонка по фигуре, укорачивание брюк и рукавов, замена молнии, ремонт верхней одежды, пошив. У метро «Нижегородская».",
-  "image": "img/hero.webp",
+  "image": "https://k41705594-boop.github.io/atelier-nizhegorodskaya/img/og.jpg",
+  "url": "https://k41705594-boop.github.io/atelier-nizhegorodskaya/",
   "telephone": "+7-967-035-55-22",
   "address": {
     "@type": "PostalAddress",
@@ -128,7 +135,14 @@ p,dd,figcaption{text-wrap:pretty}
 .slogan{font-family:var(--display);font-size:clamp(28px,3.1vw,42px);line-height:1.08;letter-spacing:-.015em;margin:clamp(28px,3vw,40px) 0 16px;text-wrap:balance}
 .hero .lede{color:var(--ink);margin-bottom:32px}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
-.rating{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:16px;font-size:15px;color:var(--muted);text-decoration:none}
+.meta-row{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;margin-top:16px}
+.open{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-size:15px;color:var(--muted)}
+.open i{width:8px;height:8px;border-radius:50%;background:#9aa3ad;flex:none}
+.open.is-open i{background:#2f9e5b;box-shadow:0 0 0 4px rgba(47,158,91,.16)}
+.open.is-open b{color:var(--ink)}
+.ct .open{font-family:var(--text);font-size:15px;color:var(--on-suit-muted);min-height:0;margin-top:10px}
+.ct .open.is-open b{color:var(--on-suit)}
+.rating{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-size:15px;color:var(--muted);text-decoration:none}
 .rating b{color:var(--ink);font-weight:600}
 .rating svg{color:var(--thread)}
 .rating:hover span{text-decoration:underline;text-underline-offset:3px}
@@ -371,10 +385,13 @@ dialog.sheet[open]{animation:pop .35s var(--ease)}
         </button>
         <a class="btn btn-line" href="tel:+79670355522">Позвонить</a>
       </div>
+      <div class="meta-row">
+      <p class="open js-open" hidden><i></i><span></span></p>
       <a class="rating" href="https://yandex.ru/maps/org/atelier/192716697208/reviews/" target="_blank" rel="noopener">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg>
         <span><b>4,5</b> на Яндекс Картах, 39 оценок</span>
       </a>
+      </div>
     </div>
     <figure class="hero-photo">
       <img src="img/hero.webp" alt="Портной кроит ткань на деревянном столе" width="1200" height="1800" fetchpriority="high">
@@ -487,7 +504,7 @@ dialog.sheet[open]{animation:pop .35s var(--ease)}
         <dl>
           <div><dt>Адрес</dt><dd>Москва, Нижегородская ул., 29-33с7<small>Нижегородский район, метро «Нижегородская»</small></dd></div>
           <div><dt>Телефон и мессенджеры</dt><dd><a href="tel:+79670355522">+7 967 035-55-22</a><small>WhatsApp, Telegram и звонки</small></dd></div>
-          <div><dt>Часы работы</dt><dd>Пн–пт 11:00–19:00<br>Сб 11:00–18:00<small>воскресенье — выходной</small></dd></div>
+          <div><dt>Часы работы</dt><dd>Пн–пт 11:00–19:00<br>Сб 11:00–18:00<small>воскресенье — выходной</small><p class="open js-open" hidden><i></i><span></span></p></dd></div>
         </dl>
         <div class="msg-row" id="msgRow"></div>
       </div>
@@ -560,6 +577,24 @@ dialog.sheet[open]{animation:pop .35s var(--ease)}
   });
   document.getElementById('sheetClose').addEventListener('click',function(){sheet.close()});
   sheet.addEventListener('click',function(e){if(e.target===sheet)sheet.close()});
+
+  // open / closed by her hours, Moscow time (Mon–Fri 11–19, Sat 11–18, Sun off)
+  (function(){
+    var H={1:[11,19],2:[11,19],3:[11,19],4:[11,19],5:[11,19],6:[11,18]};
+    var DAY=['в воскресенье','в понедельник','во вторник','в среду','в четверг','в пятницу','в субботу'];
+    var now;try{now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Moscow'}))}catch(e){return}
+    var d=now.getDay(),m=now.getHours()*60+now.getMinutes(),t=H[d],html,open=false;
+    if(t&&m>=t[0]*60&&m<t[1]*60){open=true;html='<b>Сейчас открыто</b>, до '+t[1]+':00'}
+    else{
+      var k,nd;
+      if(t&&m<t[0]*60){html='Закрыто, откроемся сегодня в '+t[0]+':00'}
+      else{for(k=1;k<=7;k++){nd=(d+k)%7;if(H[nd])break}
+        html='Закрыто, откроемся '+(k===1?'завтра':DAY[nd])+' в '+H[nd][0]+':00'}
+    }
+    document.querySelectorAll('.js-open').forEach(function(el){
+      el.querySelector('span').innerHTML=html;el.classList.toggle('is-open',open);el.hidden=false;
+    });
+  })();
 
   // order ticket: pick item + job -> prefilled message
   (function(){
